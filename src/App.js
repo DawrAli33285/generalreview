@@ -32,63 +32,6 @@ export default function App() {
       </p>
     </div>
 
-    {/* Videos Side by Side */}
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 max-w-6xl mx-auto">
-      
-      {/* Video 1 */}
-      <div className="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
-        <div className="bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-3">
-          <h3 className="text-white font-semibold text-sm flex items-center gap-2">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            Watch Demo 1
-          </h3>
-        </div>
-        <div className="aspect-video bg-gray-900">
-          <iframe 
-            width="100%" 
-            height="100%" 
-            style={{border: 0}} 
-            scrolling="no" 
-            src="https://go.screenpal.com/player/cT613anDPiT?width=100%&height=100%&ff=1&title=0" 
-            allowFullScreen={true}
-            title="Animation Video 1"
-          />
-        </div>
-        <div className="px-4 py-3 bg-gray-50">
-          <p className="text-xs text-gray-600 text-center">See how easy it is to get started</p>
-        </div>
-      </div>
-
-      {/* Video 2 */}
-      <div className="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
-        <div className="bg-gradient-to-r from-indigo-600 to-purple-600 px-4 py-3">
-          <h3 className="text-white font-semibold text-sm flex items-center gap-2">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            Watch Demo 2
-          </h3>
-        </div>
-        <div className="aspect-video bg-gray-900">
-          <iframe 
-            width="100%" 
-            height="100%" 
-            style={{border: 0}} 
-            scrolling="no" 
-            src="https://go.screenpal.com/player/cT613gnDPid?width=100%&height=100%&ff=1&title=0" 
-            allowFullScreen={true}
-            title="Animation Video 2"
-          />
-        </div>
-        <div className="px-4 py-3 bg-gray-50">
-          <p className="text-xs text-gray-600 text-center">Explore powerful features</p>
-        </div>
-      </div>
-    </div>
 
   </div>
 </section>
@@ -160,7 +103,6 @@ export default function App() {
                   'Detailed analytics and review tracking',
                   'Direct Google Reviews integration',
                   'Private feedback management system',
-                  'Multi-language and currency support'
                 ].map((feature, index) => (
                   <div key={index} className="flex items-start space-x-3">
                     <svg className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
